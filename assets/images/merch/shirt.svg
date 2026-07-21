@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Bentonville Barber Company vintage crest tee merchandise mock-up">
+  <rect width="400" height="400" fill="#FAF6F0"/>
+  <!-- cream-colored tee body -->
+  <path d="M120 70 L155 55 L200 78 L245 55 L280 70 L320 135 L275 158 L258 125 L258 350 L142 350 L142 125 L125 158 L80 135 Z" fill="#EFEBE3" stroke="#D4CFC6" stroke-width="2"/>
+  <!-- collar -->
+  <path d="M155 55 Q200 88 245 55 L230 80 Q200 100 170 80 Z" fill="#D4CFC6"/>
+  <!-- chest crest -->
+  <circle cx="200" cy="180" r="38" fill="none" stroke="#A44A3F" stroke-width="4"/>
+  <path d="M188 167 L200 155 L212 167 M178 183 L222 183 M183 198 L217 198" stroke="#A44A3F" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <text x="200" y="215" font-family="Georgia, serif" font-size="11" font-weight="600" fill="#A44A3F" text-anchor="middle" letter-spacing="2">EST. 2023</text>
+  <!-- subtle sleeve seams -->
+  <path d="M125 158 L142 125 M275 158 L258 125" stroke="#D4CFC6" stroke-width="1.5" fill="none" opacity="0.6"/>
+</svg>

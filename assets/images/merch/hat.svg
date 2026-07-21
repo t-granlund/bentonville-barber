@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Bentonville Barber Company dad hat merchandise mock-up">
+  <rect width="400" height="400" fill="#FAF6F0"/>
+  <!-- soft unstructured crown -->
+  <path d="M110 250 Q108 168 200 140 Q292 168 290 250 Z" fill="#1F1A17"/>
+  <!-- curved bill -->
+  <path d="M110 250 Q200 296 290 250 L306 274 Q200 328 94 274 Z" fill="#1F1A17"/>
+  <!-- subtle panel seams -->
+  <path d="M200 140 L160 250 M200 140 L240 250" stroke="#3A342E" stroke-width="2" fill="none" opacity="0.6"/>
+  <!-- front crest patch -->
+  <circle cx="200" cy="196" r="30" fill="none" stroke="#C19B5F" stroke-width="3.5"/>
+  <path d="M190 186 L200 176 L210 186 M182 201 L218 201 M186 214 L214 214" stroke="#C19B5F" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- sweatband line -->
+  <path d="M120 250 Q200 262 280 250" stroke="#3A342E" stroke-width="2" fill="none" opacity="0.5"/>
+  <!-- top button -->
+  <circle cx="200" cy="140" r="5" fill="#C19B5F"/>
+</svg>

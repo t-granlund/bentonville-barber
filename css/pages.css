@@ -1,0 +1,95 @@
+/* Page-specific styles using Material 3 tokens */
+
+.services-hero,
+.team-hero,
+.reviews-hero,
+.merch-hero,
+.booking-hero,
+.location-hero,
+.legal-hero,
+.gallery-hero {
+  padding-block: var(--space-3xl);
+}
+
+.services-hero,
+.team-hero,
+.merch-hero,
+.location-hero,
+.legal-hero,
+.gallery-hero {
+  background-color: var(--md-sys-color-surface-variant);
+}
+
+.booking-hero {
+  background-color: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+  text-align: center;
+}
+
+.booking-hero h1,
+.booking-hero p {
+  color: var(--md-sys-color-on-primary);
+}
+
+.service-category {
+  margin-bottom: var(--space-2xl);
+}
+
+.service-category__title {
+  display: inline-block;
+  font-family: var(--md-sys-typescale-label-large-font);
+  font-size: var(--md-sys-typescale-label-large-size);
+  font-weight: var(--md-sys-typescale-label-large-weight);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--md-sys-color-primary);
+  border-bottom: 2px solid var(--md-sys-color-secondary);
+  padding-bottom: var(--space-xs);
+  margin-bottom: var(--space-lg);
+}
+
+.legal-content {
+  max-width: var(--measure);
+  margin-inline: auto;
+}
+
+/* Gallery page */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-lg);
+}
+
+.gallery-item {
+  margin: 0;
+  background: var(--md-sys-color-surface-container-lowest);
+  border-radius: var(--md-sys-shape-corner-medium);
+  overflow: hidden;
+  box-shadow: var(--md-sys-elevation-level1);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.gallery-item figcaption {
+  padding: var(--space-md) var(--space-lg);
+  font-family: var(--md-sys-typescale-body-medium-font);
+  font-size: var(--md-sys-typescale-body-medium-size);
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+@media (max-width: 640px) {
+  .services-hero,
+  .team-hero,
+  .reviews-hero,
+  .merch-hero,
+  .booking-hero,
+  .location-hero,
+  .legal-hero,
+  .gallery-hero {
+    padding-block: var(--space-2xl);
+  }
+}

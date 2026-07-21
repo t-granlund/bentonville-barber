@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Bentonville Barber Company long sleeve tee merchandise mock-up">
+  <rect width="400" height="400" fill="#FAF6F0"/>
+  <!-- body + long sleeves (single closed outline) -->
+  <path d="M120 60 L150 70 Q200 92 250 70 L280 60 L305 72 L340 280 L305 296 L300 130 L260 344 L140 344 L100 130 L95 296 L60 280 L95 72 Z" fill="#1F1A17"/>
+  <!-- neckline collar -->
+  <path d="M150 70 Q200 96 250 70 L238 94 Q200 110 162 94 Z" fill="#3A342E"/>
+  <!-- gold cuffs -->
+  <rect x="56" y="276" width="42" height="18" rx="4" fill="#C19B5F"/>
+  <rect x="302" y="276" width="42" height="18" rx="4" fill="#C19B5F"/>
+  <!-- chest crest -->
+  <circle cx="200" cy="176" r="33" fill="none" stroke="#C19B5F" stroke-width="4"/>
+  <path d="M190 166 L200 156 L210 166 M182 181 L218 181 M186 195 L214 195" stroke="#C19B5F" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <text x="200" y="252" font-family="Georgia, serif" font-size="15" font-weight="600" fill="#C19B5F" text-anchor="middle" letter-spacing="1">BARBER CO.</text>
+</svg>

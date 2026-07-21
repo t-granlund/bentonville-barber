@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Bentonville Barber Company trail cap merchandise mock-up">
+  <rect width="400" height="400" fill="#FAF6F0"/>
+  <!-- curved visor / bill -->
+  <path d="M118 252 Q200 304 282 252 L298 278 Q200 336 102 278 Z" fill="#1F1A17"/>
+  <!-- structured crown -->
+  <path d="M118 252 Q114 166 200 148 Q286 166 282 252 Z" fill="#1F1A17"/>
+  <!-- panel seams -->
+  <path d="M200 148 L160 252 M200 148 L240 252" stroke="#3A342E" stroke-width="2.5" fill="none"/>
+  <path d="M118 252 L200 148 L282 252" stroke="#3A342E" stroke-width="2.5" fill="none"/>
+  <!-- front accent band -->
+  <rect x="146" y="166" width="108" height="28" rx="4" fill="#C19B5F"/>
+  <text x="200" y="186" font-family="Georgia, serif" font-size="13" font-weight="600" fill="#1F1A17" text-anchor="middle" letter-spacing="2">BENTONVILLE</text>
+  <!-- top button -->
+  <circle cx="200" cy="148" r="6" fill="#C19B5F"/>
+</svg>

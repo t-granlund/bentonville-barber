@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Stylized downtown Bentonville location map">
+  <rect width="600" height="400" fill="#EFEBE3"/>
+  <rect x="40" y="40" width="520" height="320" rx="8" fill="#FAF6F0" stroke="#8A817C" stroke-width="2"/>
+  <line x1="120" y1="40" x2="120" y2="360" stroke="#8A817C" stroke-width="2" stroke-dasharray="8 6"/>
+  <line x1="40" y1="150" x2="560" y2="150" stroke="#8A817C" stroke-width="2" stroke-dasharray="8 6"/>
+  <line x1="40" y1="260" x2="560" y2="260" stroke="#8A817C" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="180" y="120" width="160" height="90" rx="6" fill="#1F1A17"/>
+  <text x="260" y="155" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#C19B5F" text-anchor="middle">BENTONVILLE</text>
+  <text x="260" y="178" font-family="Inter, sans-serif" font-size="13" fill="#FAF6F0" text-anchor="middle">BARBER CO.</text>
+  <text x="260" y="198" font-family="Inter, sans-serif" font-size="11" fill="#FAF6F0" text-anchor="middle">113 W Central Ave, 2nd Floor</text>
+  <circle cx="260" cy="170" r="8" fill="#C19B5F"/>
+  <text x="420" y="90" font-family="Georgia, serif" font-size="14" fill="#2A4B3A" font-weight="600">Walton’s 5 &amp; 10</text>
+  <text x="70" y="290" font-family="Georgia, serif" font-size="14" fill="#2A4B3A" font-weight="600">Crystal Bridges</text>
+  <text x="420" y="330" font-family="Georgia, serif" font-size="14" fill="#2A4B3A" font-weight="600">Downtown Square</text>
+</svg>

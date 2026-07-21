@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Source photos (processed assets are in assets/)
+Photos-and-video/
+
+# Editor
+*.swp
+*.swo
+*~
