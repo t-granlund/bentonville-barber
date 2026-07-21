@@ -43,7 +43,7 @@ def test_axe_zero_violations(page, server_url: str, page_name: str) -> None:
     result = page.evaluate(
         """() => {
             return new Promise((resolve, reject) => {
-                axe.run({ runOnly: { type: 'tag', values: ['wcag2a','wcag2aa'] } }, (err, results) => {
+                axe.run({ runOnly: { type: 'tag', values: ['wcag2a','wcag2aa','wcag2aaa','wcag21a','wcag21aa','wcag21aaa'] } }, (err, results) => {
                     if (err) reject(err);
                     else resolve({
                         violations: results.violations.map(v => v.id),

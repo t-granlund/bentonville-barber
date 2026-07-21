@@ -8,7 +8,7 @@ SITE_URL = "https://www.bentonvillebarbercompany.com"
 
 FONTS = """<link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">"""
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&amp;display=swap" rel="stylesheet">"""
 
 CSS = """<link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/base.css">

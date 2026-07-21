@@ -1,18 +1,17 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap');
-
 :root {
   /* Primitive brand colors */
   --color-ink: #15120F;
   --color-charcoal: #1F1B17;
   --color-warm-gray: #2B2622;
-  --color-brick: #9C4B3A;
-  --color-brick-dark: #7A3A2D;
+  --color-brick: #743328;
+  --color-brick-dark: #5A2516;
   --color-mustard: #C6A24E;
+  --color-mustard-light: #E4C36E;
   --color-mustard-dark: #9A7D3C;
   --color-cream: #F4F1EA;
   --color-cream-warm: #E9E4DA;
   --color-stone: #7D7870;
-  --color-stone-light: #A39E94;
+  --color-stone-light: #8A857C;
   --color-white: #FFFFFF;
 
   /* Material 3 color tokens mapped to Bentonville Barber brand */
@@ -35,7 +34,7 @@
   --md-sys-color-surface: var(--color-cream);
   --md-sys-color-on-surface: var(--color-ink);
   --md-sys-color-surface-variant: var(--color-cream-warm);
-  --md-sys-color-on-surface-variant: #4F4B45;
+  --md-sys-color-on-surface-variant: #45413B;
   --md-sys-color-inverse-surface: var(--color-ink);
   --md-sys-color-inverse-on-surface: var(--color-cream);
   --md-sys-color-outline: var(--color-stone);
@@ -116,26 +115,22 @@
 
   --md-sys-typescale-title-small-font: Roboto, system-ui, sans-serif;
   --md-sys-typescale-title-small-size: 0.875rem;
-  --md-sys-typescale-title-small-weight: 500;
-  --md-sys-typescale-title-small-line-height: 1.25rem;
+  --md-sys-typescale-title-small-line-height: 1.3125rem;
   --md-sys-typescale-title-small-tracking: 0.00625rem;
 
   --md-sys-typescale-label-large-font: Roboto, system-ui, sans-serif;
   --md-sys-typescale-label-large-size: 0.875rem;
-  --md-sys-typescale-label-large-weight: 500;
-  --md-sys-typescale-label-large-line-height: 1.25rem;
+  --md-sys-typescale-label-large-line-height: 1.3125rem;
   --md-sys-typescale-label-large-tracking: 0.00625rem;
 
   --md-sys-typescale-label-medium-font: Roboto, system-ui, sans-serif;
   --md-sys-typescale-label-medium-size: 0.75rem;
-  --md-sys-typescale-label-medium-weight: 500;
-  --md-sys-typescale-label-medium-line-height: 1rem;
+  --md-sys-typescale-label-medium-line-height: 1.125rem;
   --md-sys-typescale-label-medium-tracking: 0.03125rem;
 
   --md-sys-typescale-label-small-font: Roboto, system-ui, sans-serif;
-  --md-sys-typescale-label-small-size: 0.6875rem;
-  --md-sys-typescale-label-small-weight: 500;
-  --md-sys-typescale-label-small-line-height: 1rem;
+  --md-sys-typescale-label-small-size: 0.75rem;
+  --md-sys-typescale-label-small-line-height: 1.125rem;
   --md-sys-typescale-label-small-tracking: 0.03125rem;
 
   --md-sys-typescale-body-large-font: Roboto, system-ui, sans-serif;
@@ -146,14 +141,12 @@
 
   --md-sys-typescale-body-medium-font: Roboto, system-ui, sans-serif;
   --md-sys-typescale-body-medium-size: 0.875rem;
-  --md-sys-typescale-body-medium-weight: 400;
-  --md-sys-typescale-body-medium-line-height: 1.25rem;
+  --md-sys-typescale-body-medium-line-height: 1.3125rem;
   --md-sys-typescale-body-medium-tracking: 0.015625rem;
 
   --md-sys-typescale-body-small-font: Roboto, system-ui, sans-serif;
   --md-sys-typescale-body-small-size: 0.75rem;
-  --md-sys-typescale-body-small-weight: 400;
-  --md-sys-typescale-body-small-line-height: 1rem;
+  --md-sys-typescale-body-small-line-height: 1.125rem;
   --md-sys-typescale-body-small-tracking: 0.025rem;
 
   /* Material 3 shape tokens */
@@ -200,6 +193,13 @@
   --measure: 70ch;
   --measure-wide: 80ch;
   --max-width: 1280px;
+
+  /* WCAG 2.2 AAA enhancements */
+  --scroll-margin-top: 80px;
+  --touch-target-min: 44px;
+  --focus-ring-width: 4px;
+  --focus-ring-offset: 2px;
+
   color-scheme: light dark;
 }
 
