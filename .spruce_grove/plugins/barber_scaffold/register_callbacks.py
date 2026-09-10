@@ -14,16 +14,11 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-from rich.console import Console
-from rich.panel import Panel
-
-from spruce_grove.callbacks import register_callback
-
 _LIB = Path.home() / ".spruce_grove" / "lib"
 if str(_LIB) not in sys.path:
     sys.path.insert(0, str(_LIB))
 
-_OUTDIR = Path.cwd() / "site-out"
+from grove_site_core.cli import register_scaffold_command  # noqa: E402 -- sys.path bootstrap above is the plugin-lib contract
 
 PROFILE = {
     "brand_name": "Bentonville Barber Company",
@@ -71,53 +66,11 @@ PROFILE = {
     "footer_note": "Hometown pride, NWA grown. Scaffolding by the grove -- leave it better than we found it.",
 }
 
-_COMMANDS = {"barber-scaffold", "bbc-scaffold"}
-
-
-def _missing_core(console: Console) -> None:
-    console.print(
-        Panel(
-            "The shared scaffolder library was not found at\n"
-            f"[cyan]{_LIB / 'grove_site_core'}[/cyan]\n\n"
-            "Ask your developer to install grove_site_core (user-tier, same machine).",
-            title="barber-scaffold: missing dependency",
-            border_style="red",
-        )
-    )
-
-
-def _barber_scaffold(command: str, name: str):
-    """Handle /barber-scaffold; pass anything else through (plugin contract)."""
-    if name not in _COMMANDS:
-        return None
-
-    console = Console()
-    try:
-        from grove_site_core.builder import build_site
-    except ImportError:
-        _missing_core(console)
-        return True
-
-    report = build_site(PROFILE, _OUTDIR)
-    files = "\n".join(f"[#98B79E]{p.name}[/#98B79E]" for p in report["written"])
-    console.print(
-        Panel(
-            f"Generated a fresh grove-styled site starter:\n{files}\n\n"
-            f"[dim]Location: {report['outdir']}\n"
-            "Preview: open site-out/index.html in your browser.\n"
-            "Gates:  open site-out/checklist.html before launch day.[/dim]",
-            title="[#D2A069]Bentonville Barber Company[/#D2A069]",
-            subtitle="site-out/ only \N{DOT OPERATOR} no network \N{DOT OPERATOR} existing pages untouched",
-            border_style="#588F5E",
-            padding=(1, 2),
-        )
-    )
-    return True
-
-
-def _barber_help():
-    return [("/barber-scaffold", "Generate the Bentonville Barber Co. grove-styled site starter into ./site-out")]
-
-
-register_callback("custom_command", _barber_scaffold)
-register_callback("custom_command_help", _barber_help)
+register_scaffold_command(
+    name="barber-scaffold",
+    profiles={"site": PROFILE},
+    outroot=Path.cwd() / "site-out",
+    help_line="Generate the Bentonville Barber Co. grove-styled site starter into ./site-out",
+    panel_title="Bentonville Barber Company",
+    aliases=("bbc-scaffold",),
+)
